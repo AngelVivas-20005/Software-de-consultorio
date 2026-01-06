@@ -1,0 +1,22 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Raylib-cs" Version="7.0.1" />
+    <!-- Include all resource folders -->
+    <Content Include="Resources\**" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="Consultas\**" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="Consultas pendientes\**" CopyToOutputDirectory="PreserveNewest" />
+    
+    <!-- Don't forget raylib.dll -->
+    <Content Include="raylib.dll" CopyToOutputDirectory="PreserveNewest" />
+</ItemGroup>
+  
+</Project>

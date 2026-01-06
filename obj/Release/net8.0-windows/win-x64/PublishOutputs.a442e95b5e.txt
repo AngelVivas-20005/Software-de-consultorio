@@ -1,0 +1,25 @@
+C:\Angel\Projects\ConsultasDoctorRaul\bin\Release\net8.0-windows\win-x64\publish\ConsultasDoctorRaul.pdb
+C:\Angel\Projects\ConsultasDoctorRaul\bin\Release\net8.0-windows\win-x64\publish\Resources\arial.ttf
+C:\Angel\Projects\ConsultasDoctorRaul\bin\Release\net8.0-windows\win-x64\publish\Resources\arrow1.png
+C:\Angel\Projects\ConsultasDoctorRaul\bin\Release\net8.0-windows\win-x64\publish\Resources\arrow2.png
+C:\Angel\Projects\ConsultasDoctorRaul\bin\Release\net8.0-windows\win-x64\publish\Resources\arrow3.png
+C:\Angel\Projects\ConsultasDoctorRaul\bin\Release\net8.0-windows\win-x64\publish\Resources\arrow4.png
+C:\Angel\Projects\ConsultasDoctorRaul\bin\Release\net8.0-windows\win-x64\publish\Resources\erase.png
+C:\Angel\Projects\ConsultasDoctorRaul\bin\Release\net8.0-windows\win-x64\publish\Consultas\30852324.png
+C:\Angel\Projects\ConsultasDoctorRaul\bin\Release\net8.0-windows\win-x64\publish\Consultas\30890743.png
+C:\Angel\Projects\ConsultasDoctorRaul\bin\Release\net8.0-windows\win-x64\publish\Consultas\30890743.txt
+C:\Angel\Projects\ConsultasDoctorRaul\bin\Release\net8.0-windows\win-x64\publish\Consultas\30890749.png
+C:\Angel\Projects\ConsultasDoctorRaul\bin\Release\net8.0-windows\win-x64\publish\Consultas\31000000.png
+C:\Angel\Projects\ConsultasDoctorRaul\bin\Release\net8.0-windows\win-x64\publish\Consultas\31000000.txt
+C:\Angel\Projects\ConsultasDoctorRaul\bin\Release\net8.0-windows\win-x64\publish\Consultas\31567845.png
+C:\Angel\Projects\ConsultasDoctorRaul\bin\Release\net8.0-windows\win-x64\publish\Consultas\31567845.txt
+C:\Angel\Projects\ConsultasDoctorRaul\bin\Release\net8.0-windows\win-x64\publish\Consultas\32333558.png
+C:\Angel\Projects\ConsultasDoctorRaul\bin\Release\net8.0-windows\win-x64\publish\Consultas\32333558.txt
+C:\Angel\Projects\ConsultasDoctorRaul\bin\Release\net8.0-windows\win-x64\publish\Consultas pendientes\Consultas pendientes.txt
+C:\Angel\Projects\ConsultasDoctorRaul\bin\Release\net8.0-windows\win-x64\publish\raylib.dll
+C:\Angel\Projects\ConsultasDoctorRaul\bin\Release\net8.0-windows\win-x64\publish\D3DCompiler_47_cor3.dll
+C:\Angel\Projects\ConsultasDoctorRaul\bin\Release\net8.0-windows\win-x64\publish\PenImc_cor3.dll
+C:\Angel\Projects\ConsultasDoctorRaul\bin\Release\net8.0-windows\win-x64\publish\PresentationNative_cor3.dll
+C:\Angel\Projects\ConsultasDoctorRaul\bin\Release\net8.0-windows\win-x64\publish\vcruntime140_cor3.dll
+C:\Angel\Projects\ConsultasDoctorRaul\bin\Release\net8.0-windows\win-x64\publish\wpfgfx_cor3.dll
+C:\Angel\Projects\ConsultasDoctorRaul\bin\Release\net8.0-windows\win-x64\publish\ConsultasDoctorRaul.exe
